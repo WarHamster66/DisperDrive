@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.18/DisperDrive.apk",
-  "sha256": "3c4cba029161a3118258674535d9e01bd0823e4df8c456cc661dbd865d7a5f46",
-  "notes": "Интерфейс: ровные подписи кнопок, климат в два ряда, подробности по шинам под «!», цветные замки доступов и лицензии"
+  "versionCode": 19,
+  "versionName": "0.19",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.19/DisperDrive.apk",
+  "sha256": "8806bdbcccfd6cce4a0ca0e7aaf533e02523501a8a1486f670866a0597f3850e",
+  "notes": "Оформление приложения на выбор: Текущее, Стекло GMC, Цветной iOS (Диагностика → Оформление приложения); ровные ряды кнопок"
 }
