@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.19/DisperDrive.apk",
-  "sha256": "8806bdbcccfd6cce4a0ca0e7aaf533e02523501a8a1486f670866a0597f3850e",
-  "notes": "Оформление приложения на выбор: Текущее, Стекло GMC, Цветной iOS (Диагностика → Оформление приложения); ровные ряды кнопок"
+  "versionCode": 20,
+  "versionName": "0.20",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.20/DisperDrive.apk",
+  "sha256": "4682db214ea65e3758fcf2f37685200f37d15f9402c425900cbfcdefba9ede3f",
+  "notes": "Новые разделы «Вождение» и «Салон»: переключение режимов и запоминание при запуске, Start-Stop / Auto Hold / ESC Sport / спуск с горы при запуске, подсветка салона, HUD, окна, память сиденья. В «Машине»: АКБ, масло, батарейки датчиков шин, кузов, беспроводная зарядка, сброс ТО. Выбор режима и экран «Машина» в центре приборки, приложение «DD Режим» для кнопки ★, виджеты на рабочий стол. Команды машине проверяем на практике."
 }
