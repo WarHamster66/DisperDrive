@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.17/DisperDrive.apk",
-  "sha256": "047c5669aeaadaafa10226a62fdcc6a146107c0fd8093ef0d331ceba7a906b7b",
-  "notes": "Исправлено: ложный «Входящий вызов» на панели после запуска машины"
+  "versionCode": 18,
+  "versionName": "0.18",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.18/DisperDrive.apk",
+  "sha256": "3c4cba029161a3118258674535d9e01bd0823e4df8c456cc661dbd865d7a5f46",
+  "notes": "Интерфейс: ровные подписи кнопок, климат в два ряда, подробности по шинам под «!», цветные замки доступов и лицензии"
 }
