@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.16/DisperDrive.apk",
-  "sha256": "3ec515513645a1b27e824a5fabbf2e7b9ed994d4d0de9b27be649e8148c4b024",
-  "notes": "Исправлено: панель снова надёжно выводится на приборку"
+  "versionCode": 17,
+  "versionName": "0.17",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.17/DisperDrive.apk",
+  "sha256": "047c5669aeaadaafa10226a62fdcc6a146107c0fd8093ef0d331ceba7a906b7b",
+  "notes": "Исправлено: ложный «Входящий вызов» на панели после запуска машины"
 }
