@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.15/DisperDrive.apk",
-  "sha256": "dd4bf5ab0e1f5f7cce4bc5622bfcd8158d653cfc2e9b1be255f8c9c0d1fe171c",
-  "notes": "Панель надёжно включается после запуска ГУ; активация по VIN"
+  "versionCode": 16,
+  "versionName": "0.16",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.16/DisperDrive.apk",
+  "sha256": "3ec515513645a1b27e824a5fabbf2e7b9ed994d4d0de9b27be649e8148c4b024",
+  "notes": "Исправлено: панель снова надёжно выводится на приборку"
 }
