@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.39/DisperDrive.apk",
-  "sha256": "a5098cb1b1d2b2c563b33c3b69e25d52c25cd104635fb8bf7542fffab4d9e672",
-  "notes": "StarLine в разделе «Машина»: вход своей учётной записью, температура двигателя и салона, напряжение, моточасы. Температура двигателя — на приветствии и приборке. Карточка «При автозапуске StarLine»: подогрев руля и сидений, вентиляция, температура климата. Только чтение и настройки сигнализации, команд машине нет."
+  "versionCode": 40,
+  "versionName": "0.40",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.40/DisperDrive.apk",
+  "sha256": "618622694e1ff9607e372fe60f25b80fcd70e339f1ff600cf93fb9f1b82354bd",
+  "notes": "StarLine: вход с флешки — файл starline.txt в корне (AppId, Secret, логин, пароль по строке), кнопка «Войти с флешки» в «Машина → StarLine»; после входа файл удаляется. Длинный Secret больше не нужно набирать на экране."
 }
