@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.40",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.40/DisperDrive.apk",
-  "sha256": "618622694e1ff9607e372fe60f25b80fcd70e339f1ff600cf93fb9f1b82354bd",
-  "notes": "StarLine: вход с флешки — файл starline.txt в корне (AppId, Secret, логин, пароль по строке), кнопка «Войти с флешки» в «Машина → StarLine»; после входа файл удаляется. Длинный Secret больше не нужно набирать на экране."
+  "versionCode": 41,
+  "versionName": "0.41",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.41/DisperDrive.apk",
+  "sha256": "89aefdc3578c2c8e2d1b02c63ea124d5f034cc51354dee3daff1f4480230aeff",
+  "notes": "Аккумулятор после стоянки (нужен вход в StarLine): «Машина → История → Аккумулятор» — строка «После стоянки» и список стоянок: сколько машина стояла и какое напряжение осталось перед запуском. Ниже 12,0 В — совет зарядить или проверить АКБ."
 }
