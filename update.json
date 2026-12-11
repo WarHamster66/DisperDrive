@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.47/DisperDrive.apk",
-  "sha256": "713f26e28bfd9e2a30ea5fd51f8ddece62117c9b61c4d74c217877e20ae56897",
-  "notes": "В «Неоне» раздел «Вид» разделён на приборку, приветствие и профили. Значки на приборке настраиваются по сторонам прямо на предпросмотре. Полоски подогрева передних сидений показывают уровень отдельно для каждого кресла. Обновлены меню климата, подсветки салона, поездок, приложений и диагностики."
+  "notes": "Обновлён дизайн «Неон» в разделах «Климат», «Машина» и «Поездки». Новые кресла показывают уровень подогрева.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.54/DisperDrive.apk",
+  "versionCode": 54,
+  "versionName": "0.54",
+  "sha256": "bba478beeebb1c31f4f0d8f3785e012c0235b39f6921c2315efc43a612d6b261"
 }
