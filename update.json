@@ -1,7 +1,7 @@
 {
-  "notes": "В режиме «Тест» обновлены разделы «Машина» и «Поездки». На обзоре автомобиля доступны управление кузовом и переходы к шинам, сервису и StarLine. В поездках можно выбрать период, открыть записи и сохранить данные в CSV или Excel XML.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.59/DisperDrive.apk",
-  "versionCode": 59,
-  "versionName": "0.59",
-  "sha256": "ae9f9ff1c031d5d85f9c2c6dfb1cfd71f0ea0d633cb5a2dd4087ad4657414958"
+  "notes": "На приборке показывается только число используемых спутников. Добавлена экспериментальная проверка фонового источника Android NMEA. Если подходящих данных нет, отображается прочерк. Для чтения вкладки HWGPS доступна отдельная служба специальных возможностей.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.62/DisperDrive.apk",
+  "versionCode": 62,
+  "versionName": "0.62",
+  "sha256": "a8babced46cfda8df859d2bb62d3972f79c981c488adb2dfe983973299fbea0f"
 }
