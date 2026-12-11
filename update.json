@@ -1,7 +1,7 @@
 {
-  "notes": "Новый режим «Тест»: обновлены «Панель» и «Вождение», сохранён живой предпросмотр приборки. «Неон» доступен отдельно.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.58/DisperDrive.apk",
-  "versionCode": 58,
-  "versionName": "0.58",
-  "sha256": "06cd7e6ce6c20711798421a53859e31c284b219392d2c61219442c174b6b773a"
+  "notes": "В режиме «Тест» обновлены разделы «Машина» и «Поездки». На обзоре автомобиля доступны управление кузовом и переходы к шинам, сервису и StarLine. В поездках можно выбрать период, открыть записи и сохранить данные в CSV или Excel XML.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.59/DisperDrive.apk",
+  "versionCode": 59,
+  "versionName": "0.59",
+  "sha256": "ae9f9ff1c031d5d85f9c2c6dfb1cfd71f0ea0d633cb5a2dd4087ad4657414958"
 }
