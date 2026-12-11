@@ -1,7 +1,7 @@
 {
-  "notes": "Обновлён дизайн «Неон» в разделах «Климат», «Машина» и «Поездки». Новые кресла показывают уровень подогрева.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.54/DisperDrive.apk",
-  "versionCode": 54,
-  "versionName": "0.54",
-  "sha256": "bba478beeebb1c31f4f0d8f3785e012c0235b39f6921c2315efc43a612d6b261"
+  "notes": "Новый режим «Тест»: обновлены «Панель» и «Вождение», сохранён живой предпросмотр приборки. «Неон» доступен отдельно.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.58/DisperDrive.apk",
+  "versionCode": 58,
+  "versionName": "0.58",
+  "sha256": "06cd7e6ce6c20711798421a53859e31c284b219392d2c61219442c174b6b773a"
 }
