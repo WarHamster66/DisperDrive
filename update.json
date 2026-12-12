@@ -1,7 +1,7 @@
 {
-  "notes": "Оформление «Тест» пока в разработке, поэтому из выбора оформлений оно убрано. Если оно было выбрано, приложение вернётся к «Неону». Остальное работает как раньше.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.66/DisperDrive.apk",
-  "versionCode": 66,
-  "versionName": "0.66",
-  "sha256": "1c538150495101353f1e45c3efdbe5f82b054c79c65aa8edc7cb05d5afe7eb11"
+  "notes": "Число спутников на приборке теперь можно брать прямо с Bluetooth-модуля GPS (HWGPS или DispeR GPS): оно видно, даже когда окно HWGPS свёрнуто. Модуль находится сам, приложение его только читает. Включается в «Доступах»: «Спутники прямо с GPS-модуля» (по умолчанию выключено).",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.67/DisperDrive.apk",
+  "versionCode": 67,
+  "versionName": "0.67",
+  "sha256": "566aff990e34ead6c86944a8763ff292c6d60825e39e4adc31703553803c2fa3"
 }
