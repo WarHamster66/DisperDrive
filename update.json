@@ -1,7 +1,7 @@
 {
-  "notes": "Поездки: в журнале видны последние 5 поездок и 3 заправки, остальные — кнопкой «Показать все». Резервная копия настроек: показывается только последняя, восстановить можно одной кнопкой.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.70/DisperDrive.apk",
-  "versionCode": 70,
-  "versionName": "0.70",
-  "sha256": "6fbbb13bf83509d4ec9a69b9dd288d179d5917c7ec560089ce3f1d6e59873d14"
+  "notes": "Кнопки руля и спутники HWGPS: на этих ГУ системное окно «Включить службу?» в спецвозможностях не открывается (ошибка прошивки). Теперь приложение включает свои службы само и возвращает их после принудительной остановки. Нужно один раз выдать право с компьютера: adb shell pm grant ru.disper.drive android.permission.WRITE_SECURE_SETTINGS",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.71/DisperDrive.apk",
+  "versionCode": 71,
+  "versionName": "0.71",
+  "sha256": "e161aa7b666736c2b9d12e8789a04d1b1236ba18b55e584e31581166cb879709"
 }
