@@ -1,7 +1,7 @@
 {
-  "notes": "В оформлении «Тест» выбранные кнопки на «Панели» и в «Вождении» подсвечиваются по настоящему состоянию, серых «призраков» больше нет. В «Машине» «Центр. замок» не выглядит нажатым, когда замок открыт.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.65/DisperDrive.apk",
-  "versionCode": 65,
-  "versionName": "0.65",
-  "sha256": "183c693ee2df50abb5419eaaf17fb57e9b5f708631283c85ce3e8d4332226fd9"
+  "notes": "Оформление «Тест» пока в разработке, поэтому из выбора оформлений оно убрано. Если оно было выбрано, приложение вернётся к «Неону». Остальное работает как раньше.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.66/DisperDrive.apk",
+  "versionCode": 66,
+  "versionName": "0.66",
+  "sha256": "1c538150495101353f1e45c3efdbe5f82b054c79c65aa8edc7cb05d5afe7eb11"
 }
