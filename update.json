@@ -1,7 +1,7 @@
 {
-  "notes": "Число спутников на приборке теперь можно брать прямо с Bluetooth-модуля GPS (HWGPS или DispeR GPS): оно видно, даже когда окно HWGPS свёрнуто. Модуль находится сам, приложение его только читает. Включается в «Доступах»: «Спутники прямо с GPS-модуля» (по умолчанию выключено).",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.67/DisperDrive.apk",
-  "versionCode": 67,
-  "versionName": "0.67",
-  "sha256": "566aff990e34ead6c86944a8763ff292c6d60825e39e4adc31703553803c2fa3"
+  "notes": "Исправлено: после заправки с включённым зажиганием приложение не замечало заправку и не спрашивало цену — теперь уровень «до заправки» берётся самый низкий за стоянку. Спутники с GPS-модуля: после выключения Bluetooth (мотор заглушили) связь с модулем восстанавливается сама.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.68/DisperDrive.apk",
+  "versionCode": 68,
+  "versionName": "0.68",
+  "sha256": "7221e109c87db22a84ab77425b88abeb60aa9ebb5b55ccfc99d530d182928c76"
 }
