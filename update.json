@@ -1,7 +1,7 @@
 {
-  "notes": "Приложение открывается сразу на «Климате». «Доступы»: одна кнопка «Выдать все доступы» — через root выдаёт всё сразу, включая спецвозможности для кнопок руля и спутников; пять замков показывают, что выдано. Без root нужна одна команда с компьютера (её покажет сообщение).",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.72/DisperDrive.apk",
-  "versionCode": 72,
-  "versionName": "0.72",
-  "sha256": "14c7e2a3a344b456c50309de7874c0c3f622234f53058ce73d341351425ed071"
+  "notes": "Служебное обновление: новое оформление для проверки в режиме разработчика. Для обычной работы ничего не меняется.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.73/DisperDrive.apk",
+  "versionCode": 73,
+  "versionName": "0.73",
+  "sha256": "60d0b4dc102aaefc9a057295c29a2a306def23d32e9e20d8162a5249aa048983"
 }
