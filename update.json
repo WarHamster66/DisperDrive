@@ -1,7 +1,7 @@
 {
-  "notes": "DISPER DRIVE 1.0.3. Диагностика отправляется напрямую на dispersky.com без ожидания Telegram. Архив и комментарий доступны в кабинете автора. В Telegram приходит только уведомление без вложения, VIN и комментария. Сохранение на флешку доступно как раньше.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.3/DisperDrive.apk",
-  "versionCode": 103,
-  "versionName": "1.0.3",
-  "sha256": "292c4d2242c5cb9c55a6594eec83a98e596ae7ae8e7a355eea0a8f9c887a9859"
+  "notes": "DISPER DRIVE 1.0.4. Счётчик спутников на приборке получает данные Bluetooth-модуля независимо от обновления координат Android. При коротких пропусках сохраняется последнее показание. Ноль отображается сразу, прочерк — через 10 секунд без свежих данных. Добавлена диагностика источников сигнала.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.4/DisperDrive.apk",
+  "versionCode": 104,
+  "versionName": "1.0.4",
+  "sha256": "aab32b59cee25707e735b327be803c0cad483de89fc07f2579358accfffd70e9"
 }
