@@ -1,7 +1,7 @@
 {
-  "notes": "Исправлено: смена оформления приложения теперь срабатывает из любого оформления.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v0.74/DisperDrive.apk",
-  "versionCode": 74,
-  "versionName": "0.74",
-  "sha256": "d958d4db07e76cee92d317b6b3986adb7e659ddc99a8dba48a60f73e8f515a42"
+  "notes": "DISPER DRIVE 1.0.0 — первая версия для тестирования. Диагностика собирается одним архивом: журнал работы, падения приложения, сигналы машины, настройки, прошивка ГУ и список приложений. «Диагностика» → «Сохранить диагностику на флешку».",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.0/DisperDrive.apk",
+  "versionCode": 100,
+  "versionName": "1.0.0",
+  "sha256": "665d146917a371b44f51147f73392fd811c6214b28ffab93a66500157ff56ffd"
 }
