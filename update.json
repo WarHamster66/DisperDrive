@@ -1,7 +1,7 @@
 {
-  "notes": "DISPER DRIVE 1.0.0 — первая версия для тестирования. Диагностика собирается одним архивом: журнал работы, падения приложения, сигналы машины, настройки, прошивка ГУ и список приложений. «Диагностика» → «Сохранить диагностику на флешку».",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.0/DisperDrive.apk",
-  "versionCode": 100,
-  "versionName": "1.0.0",
-  "sha256": "665d146917a371b44f51147f73392fd811c6214b28ffab93a66500157ff56ffd"
+  "notes": "DISPER DRIVE 1.0.1. «Диагностика» → «Отправить диагностику автору»: архив уходит автору по интернету, Telegram в машине не нужен. Можно коротко написать, что случилось. Если отправить не вышло — «Сохранить на флешку».",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.1/DisperDrive.apk",
+  "versionCode": 101,
+  "versionName": "1.0.1",
+  "sha256": "741f54d82ff20ed1993f3fe657ff00d5b671f6b747a838594f4ee1c074c18217"
 }
