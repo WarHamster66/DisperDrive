@@ -1,7 +1,7 @@
 {
-  "notes": "DISPER DRIVE 1.0.2. Диагностика стала подробнее: в журнал пишутся версия при каждом запуске и установка обновлений, системный журнал собирается за больший срок (важное, сообщения приложения, запуски и остановки).",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.2/DisperDrive.apk",
-  "versionCode": 102,
-  "versionName": "1.0.2",
-  "sha256": "b1bf2c24b87a8ece856dded108aa51a16d8880dd430195dc742e9aaee88e9f0d"
+  "notes": "DISPER DRIVE 1.0.3. Диагностика отправляется напрямую на dispersky.com без ожидания Telegram. Архив и комментарий доступны в кабинете автора. В Telegram приходит только уведомление без вложения, VIN и комментария. Сохранение на флешку доступно как раньше.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.3/DisperDrive.apk",
+  "versionCode": 103,
+  "versionName": "1.0.3",
+  "sha256": "292c4d2242c5cb9c55a6594eec83a98e596ae7ae8e7a355eea0a8f9c887a9859"
 }
