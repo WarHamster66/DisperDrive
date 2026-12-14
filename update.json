@@ -1,7 +1,7 @@
 {
-  "notes": "Режим разработчика: тестовое уведомление «Машина у дома» через Di.Drive. Только на машине владельца, по умолчанию выключено. Точка дома хранится на ГУ; StarLine не опрашивается.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.9/DisperDrive.apk",
-  "versionCode": 109,
-  "versionName": "1.0.9",
-  "sha256": "02c048fa0ab4c7c6eb286acc49034b72b5c83fcb6ded81af8f8172a070ee0642"
+  "notes": "Режим разработчика: при сохранении точки дома приложение само запрашивает свежую GPS-позицию, в том числе при выключенных уведомлениях. Если координата недоступна, показывает причину.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.10/DisperDrive.apk",
+  "versionCode": 110,
+  "versionName": "1.0.10",
+  "sha256": "cb4263e3ac59f7d8b1adb933af7e9d49227c977ccdf68c1c7de584bf57225f13"
 }
