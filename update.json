@@ -1,7 +1,7 @@
 {
-  "notes": "Режим разработчика: в «Машина у дома» можно явно выбрать GPS-мост HWGPS для внешнего приёмника. По умолчанию остаётся штатный GPS. Координаты хранятся на ГУ; StarLine не опрашивается.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.11/DisperDrive.apk",
-  "versionCode": 111,
-  "versionName": "1.0.11",
-  "sha256": "90353097f0880a396963ace7795db254a2f68e679e77cb99b1dfc5a7edc44596"
+  "notes": "«Машина у дома» теперь подключается через лицензию: вручную вводить ключ не нужно. Поддерживаются штатный GPS и HWGPS, точка дома хранится в машине. В журнале диагностики видны этапы отправки без координат. Сохранены компактная карта HUD, читаемый график поездок и каталог обоев.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.12/DisperDrive.apk",
+  "versionCode": 112,
+  "versionName": "1.0.12",
+  "sha256": "fa4e748329bdf29763bedd66e866804dfe69df82f3ad74813ab2f44779915acb"
 }
