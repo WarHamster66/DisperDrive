@@ -1,7 +1,7 @@
 {
-  "notes": "На экране «Вид → HUD → На стекле → Цвета текста» можно настроить цвет 11 надписей Di.Drive по отдельности. Шесть цветов и общий сброс к белому. Штатные элементы, знаки и предупреждения не меняются.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.21/DisperDrive.apk",
-  "versionCode": 121,
-  "versionName": "1.0.21",
-  "sha256": "bdf9a62f78f6876ee93d65b15c03f3800daefecdfad12777721b9e51067c7f27"
+  "notes": "Крупные кнопки обдува 3×2 во всех темах. У «Граней» и Live шкалы отделены от штатной полосы. Без root APK можно сохранить в «Загрузки» и обновиться через проводник. Приложение само проверяет новые версии и ненавязчиво сообщает о них.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.22/DisperDrive.apk",
+  "versionCode": 122,
+  "versionName": "1.0.22",
+  "sha256": "6ac86246427ae787e729ff8013b03c1b9e181059903f5b0daadf4d0f3749d455"
 }
