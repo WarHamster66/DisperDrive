@@ -1,7 +1,7 @@
 {
-  "notes": "На вкладке «Климат → Задний ряд» добавлены включение второго ряда, блокировка задней панели и отдельный AUTO. Настройки переднего ряда не изменяются. Кнопки показывают состояние, подтверждённое автомобилем.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.18/DisperDrive.apk",
-  "versionCode": 118,
-  "versionName": "1.0.18",
-  "sha256": "6e48023d41ebb78e2c4752037d40a19c3e6207ece1b91cc823d027bfb7ea14b5"
+  "notes": "Настройки проекции перенесены в «Вид → HUD». Яркость и высота настраиваются через штатный экран на стоянке. «Машина → История» разделена на сводку, АКБ, давление и события; у замеров видны дата и источник.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.20/DisperDrive.apk",
+  "versionCode": 120,
+  "versionName": "1.0.20",
+  "sha256": "5cfa6f5c4ed948fe659bd5703e5fb5588b8a4d3ddfb474e7a28cb151341d263f"
 }
