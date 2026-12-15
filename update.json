@@ -1,7 +1,7 @@
 {
-  "notes": "Мини-карта на HUD крупнее. Рядом со стрелкой видны дистанция и следующая улица от Яндекса. Включение: Вид → HUD → Карта и маршрут → Мини-карта.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.26/DisperDrive.apk",
-  "versionCode": 126,
-  "versionName": "1.0.26",
-  "sha256": "ea9c5b383c6c3a23c2ce89fec229efe22daddf52063a502c1ca70d5d9187a687"
+  "notes": "Новая вертикальная мини-карта HUD с поворотом по курсу GPS и красным указателем автомобиля. Манёвр, расстояние и следующая улица переставлены для лучшей читаемости. По полученному разрешению убраны подпись OpenStreetMap и лицензионная кнопка. Включение: Вид → HUD → Карта и маршрут → Мини-карта.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.27/DisperDrive.apk",
+  "versionCode": 127,
+  "versionName": "1.0.27",
+  "sha256": "3a0187dade17b027729d5a3a4311afb5abe90b1f4984378a4f4934637b58311d"
 }
