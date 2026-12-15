@@ -1,7 +1,7 @@
 {
-  "notes": "Настройки проекции перенесены в «Вид → HUD». Яркость и высота настраиваются через штатный экран на стоянке. «Машина → История» разделена на сводку, АКБ, давление и события; у замеров видны дата и источник.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.20/DisperDrive.apk",
-  "versionCode": 120,
-  "versionName": "1.0.20",
-  "sha256": "5cfa6f5c4ed948fe659bd5703e5fb5588b8a4d3ddfb474e7a28cb151341d263f"
+  "notes": "На экране «Вид → HUD → На стекле → Цвета текста» можно настроить цвет 11 надписей Di.Drive по отдельности. Шесть цветов и общий сброс к белому. Штатные элементы, знаки и предупреждения не меняются.",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.21/DisperDrive.apk",
+  "versionCode": 121,
+  "versionName": "1.0.21",
+  "sha256": "bdf9a62f78f6876ee93d65b15c03f3800daefecdfad12777721b9e51067c7f27"
 }
