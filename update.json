@@ -1,11 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "1.0.29",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.29/DisperDrive.apk",
-  "sha256": "18480bcee6466ceac93950eaf270296678b71b350317578dd2050833557ac202",
-  "notes": "Опустили значки приборки, переключили температуры на штатные датчики и добавили установку без root.",
+  "versionCode": 130,
+  "versionName": "1.0.30",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.30/DisperDrive.apk",
+  "sha256": "f3187bddcf94b6b20ede764c36ed905baad4824992fb29749cc90fb8ec3cf2a5",
+  "notes": "На HUD появились векторные улицы. «Контур» сохраняет масштаб, «Навигация PRO» приближает карту перед поворотом. Пробки остаются отдельной полосой.",
   "noticeAreas": [
-    "dashboard",
-    "app"
+    "hud-map"
   ]
 }
