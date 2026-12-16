@@ -1,7 +1,11 @@
 {
-  "notes": "Новая вертикальная мини-карта HUD с поворотом по курсу GPS и красным указателем автомобиля. Манёвр, расстояние и следующая улица переставлены для лучшей читаемости. По полученному разрешению убраны подпись OpenStreetMap и лицензионная кнопка. Включение: Вид → HUD → Карта и маршрут → Мини-карта.",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.27/DisperDrive.apk",
-  "versionCode": 127,
-  "versionName": "1.0.27",
-  "sha256": "3a0187dade17b027729d5a3a4311afb5abe90b1f4984378a4f4934637b58311d"
+  "versionCode": 128,
+  "versionName": "1.0.28",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.28/DisperDrive.apk",
+  "sha256": "e65f60163f498aa85647fb92844a8aae8e58661910f880809c87703267ac5403",
+  "notes": "Исправили показ приборки после активации, обновлятор и подключение StarLine.",
+  "noticeAreas": [
+    "dashboard",
+    "app"
+  ]
 }
