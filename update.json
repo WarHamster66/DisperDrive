@@ -1,9 +1,9 @@
 {
-  "versionCode": 128,
-  "versionName": "1.0.28",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.28/DisperDrive.apk",
-  "sha256": "e65f60163f498aa85647fb92844a8aae8e58661910f880809c87703267ac5403",
-  "notes": "Исправили показ приборки после активации, обновлятор и подключение StarLine.",
+  "versionCode": 129,
+  "versionName": "1.0.29",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.29/DisperDrive.apk",
+  "sha256": "18480bcee6466ceac93950eaf270296678b71b350317578dd2050833557ac202",
+  "notes": "Опустили значки приборки, переключили температуры на штатные датчики и добавили установку без root.",
   "noticeAreas": [
     "dashboard",
     "app"
