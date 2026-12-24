@@ -1,11 +1,10 @@
 {
-  "versionCode": 133,
-  "versionName": "1.0.33",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.33/DisperDrive.apk",
-  "sha256": "bb9d90940ff576264a089d5e0e5ad79e6960884dcfa770bd376cbcf680e4e2c0",
-  "notes": "Приборная панель и обновление: переводить селектор в P больше не нужно. Примерка на приборке и установка доступны при 0 км/ч.",
+  "versionCode": 134,
+  "versionName": "1.0.34",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.34/DisperDrive.apk",
+  "sha256": "46c387cbcfc84af89804ef82db13430359a2535c9f3b6e9044f2466e6231e4d7",
+  "notes": "Техническое обновление Di.Drive. Привычные темы и управление сохранены. После установки перенастраивать приложение не требуется.",
   "noticeAreas": [
-    "dashboard",
     "app"
   ]
 }
