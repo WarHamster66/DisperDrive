@@ -1,9 +1,9 @@
 {
-  "versionCode": 134,
-  "versionName": "1.0.34",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.34/DisperDrive.apk",
-  "sha256": "46c387cbcfc84af89804ef82db13430359a2535c9f3b6e9044f2466e6231e4d7",
-  "notes": "Техническое обновление Di.Drive. Привычные темы и управление сохранены. После установки перенастраивать приложение не требуется.",
+  "versionCode": 135,
+  "versionName": "1.0.35",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.35/DisperDrive.apk",
+  "sha256": "04297dd66e731498ba9a9eb149ef7d91afced4c9f4742bacbef2950cccf9ad98",
+  "notes": "Увеличили знак ограничения скорости во всех шести стилях приборки. Исправили возврат штатного знака, обновление подсказок HUD и отображение карты после закрытия Навигатора. Прерванные поездки от 500 м сохраняются в журнале с отметкой «неполная».",
   "noticeAreas": [
     "app"
   ]
