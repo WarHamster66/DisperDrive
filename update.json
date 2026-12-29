@@ -1,11 +1,11 @@
 {
-  "versionCode": 149,
-  "versionName": "1.0.49",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.49/DisperDrive.apk",
-  "sha256": "b9d19c158cd5040fac93591aa4a1edc12ed1d377acebb47d0d2782b2b25b7375",
-  "notes": "GPS и Wi-Fi теперь показывает вклад вашей машины, число участников, подтверждённые сети и время обмена. Улучшили обучение при задержке сканов. Исправили смещение камер RadarBase, из-за которого могли отсутствовать значок и голос. База заменится автоматически, настройки сохранятся.",
+  "versionCode": 150,
+  "versionName": "1.0.50",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.50/DisperDrive.apk",
+  "sha256": "1bde306633345d66c82400c45d87961b096b220066e139863a98fa100f15d889",
+  "notes": "В режиме «По краям» слева общий пробег, справа литры в баке вместо повтора запаса хода. Исправили ранний запуск приборки и скачки разметки в режиме «Дорога». В «Вид → Дорога» можно включить закрытие HUD Speed, чтобы избежать двойной озвучки. Для этой опции нужен root.",
   "noticeAreas": [
     "dashboard",
-    "app"
+    "stability"
   ]
 }
