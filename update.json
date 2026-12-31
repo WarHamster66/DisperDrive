@@ -1,11 +1,10 @@
 {
-  "versionCode": 159,
-  "versionName": "1.0.59",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.59/DisperDrive.apk",
-  "sha256": "bed142e51fac7d3a686b855f4e2654913ceb2fa341c9bef156fc54114c04cb9d",
-  "notes": "Косметические правки меню. Выровняли отступы, разделили кнопки и исправили обрезку текста на узких экранах. Упростили поиск настроек радара, HUD, GPS и Wi-Fi.",
+  "versionCode": 160,
+  "versionName": "1.0.60",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.60/DisperDrive.apk",
+  "sha256": "b48b0c01c25ee20b4bbe7c5ae28a5acbb5b766cf621174ed71087fa13a0a15d4",
+  "notes": "Две новые приборки — «Перевал» и «Хронограф». В режиме «Дорога» на всех восьми приборках можно включить дождь и снег. По умолчанию погода выключена. Режим «Авто» экспериментальный.",
   "noticeAreas": [
-    "app",
-    "stability"
+    "dashboard"
   ]
 }
