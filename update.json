@@ -1,9 +1,9 @@
 {
-  "versionCode": 166,
-  "versionName": "1.0.66",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.66/DisperDrive.apk",
-  "sha256": "c0e8f413b6d55f92ceb1ef2ef2c9c55af1491a9b5d0bc3dc932f4eaf6e248729",
-  "notes": "Расширили горную панораму во всех восьми стилях приборки. Пейзаж виден и на экранах поездки, топлива и музыки. Чтобы оставить его только на дороге, откройте «Приборка → Дорога» и выключите «Горы на всех экранах».",
+  "versionCode": 167,
+  "versionName": "1.0.67",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.67/DisperDrive.apk",
+  "sha256": "c9831d1e9841f8b2502f1cc574519b6ce09a717dad08087ffe6f6cd4c5db4ab4",
+  "notes": "«Перевал» теперь первый в списке. На новой установке сразу выбраны «Дорога» и умный круг. В меню оставили «Неон» и «Стекло». В разделе «Приборка → Значки» можно включить нужные индикаторы и выбрать сторону. Обновление сохраняет вашу приборку и раскладку.",
   "noticeAreas": [
     "dashboard"
   ]
