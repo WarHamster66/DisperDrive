@@ -1,9 +1,9 @@
 {
-  "versionCode": 164,
-  "versionName": "1.0.64",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.64/DisperDrive.apk",
-  "sha256": "48698d87d526ddae24ed30d2494add79aca42a236ca9f98aa3b97fb22ee6b070",
-  "notes": "Во всех восьми стилях приборки единая подсветка превышения скорости. Исправили таймеры подогрева после короткой остановки, обновили индикатор GPS и добавили режим «Чётче» для обоев.",
+  "versionCode": 165,
+  "versionName": "1.0.65",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.65/DisperDrive.apk",
+  "sha256": "be7800eaf649e5b65c297ddb0181d2dd1de5dd4594fa6466816b10b8d6cccf06",
+  "notes": "Обновили защиту кода и встроенной графики. Условия использования и сведения об авторах доступны в разделе «Система → Лицензия и обновления → Права и источники».",
   "noticeAreas": [
     "stability"
   ]
