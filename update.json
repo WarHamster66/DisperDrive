@@ -1,11 +1,10 @@
 {
-  "versionCode": 162,
-  "versionName": "1.0.62",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.62/DisperDrive.apk",
-  "sha256": "581e30583dde3d7946a7c997494492114ee18dcdaf00443e2f6709aef49ea2e9",
-  "notes": "Исправили наложения на экране приборки. Приветствие уступает место предупреждениям. Уточнили журнал GPS и добавили повторную проверку свежести координат перед отправкой в Android.",
+  "versionCode": 163,
+  "versionName": "1.0.63",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.63/DisperDrive.apk",
+  "sha256": "aab3309e922ed5730e9f0a8d619139defcf1271633397b0de5ff3d6353bec07b",
+  "notes": "Исправили переключение Bluetooth-блока GPS между индикатором спутников и прямым подключением. В отчёте появились этапы подключения и отдельная проверка получения позиции от Android.",
   "noticeAreas": [
-    "dashboard",
     "stability"
   ]
 }
