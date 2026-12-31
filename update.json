@@ -1,9 +1,9 @@
 {
-  "versionCode": 163,
-  "versionName": "1.0.63",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.63/DisperDrive.apk",
-  "sha256": "aab3309e922ed5730e9f0a8d619139defcf1271633397b0de5ff3d6353bec07b",
-  "notes": "Исправили переключение Bluetooth-блока GPS между индикатором спутников и прямым подключением. В отчёте появились этапы подключения и отдельная проверка получения позиции от Android.",
+  "versionCode": 164,
+  "versionName": "1.0.64",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.64/DisperDrive.apk",
+  "sha256": "48698d87d526ddae24ed30d2494add79aca42a236ca9f98aa3b97fb22ee6b070",
+  "notes": "Во всех восьми стилях приборки единая подсветка превышения скорости. Исправили таймеры подогрева после короткой остановки, обновили индикатор GPS и добавили режим «Чётче» для обоев.",
   "noticeAreas": [
     "stability"
   ]
