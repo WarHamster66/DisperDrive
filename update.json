@@ -1,9 +1,9 @@
 {
-  "versionCode": 158,
-  "versionName": "1.0.58",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.58/DisperDrive.apk",
-  "sha256": "4c47ffafda70d02f821d6e1f96af6895f5b3de5a5ad9c3b517a9a13a3b896aac",
-  "notes": "Исправили переходы из поиска, дату в журнале поездок и подписи в меню. На рисунке дороги фары по умолчанию горят. В «GPS и Wi-Fi» можно проверить Bluetooth-приёмник, посмотреть спутники и сравнить координаты с Android. Личная база Wi-Fi работает по поездкам одной машины.",
+  "versionCode": 159,
+  "versionName": "1.0.59",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.59/DisperDrive.apk",
+  "sha256": "bed142e51fac7d3a686b855f4e2654913ceb2fa341c9bef156fc54114c04cb9d",
+  "notes": "Косметические правки меню. Выровняли отступы, разделили кнопки и исправили обрезку текста на узких экранах. Упростили поиск настроек радара, HUD, GPS и Wi-Fi.",
   "noticeAreas": [
     "app",
     "stability"
