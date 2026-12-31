@@ -1,12 +1,10 @@
 {
-  "versionCode": 157,
-  "versionName": "1.0.57",
-  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.57/DisperDrive.apk",
-  "sha256": "308e342f276d0f921ca070266f1753976815ad87914e939e3a52a75e4bd0dc2a",
-  "notes": "Яркие горы на всех экранах «Классики». В «Топливе» крупнее расход и видна оценка до полного бака при выводе литров внизу. Звонок оставляет дорогу на экране. Раздельная громкость радара и приветствия, меньше повторов камер. «Климат → Сиденья» и прогрев с учётом температуры салона. История АКБ со временем данных StarLine. Клавиатура поиска и обновлённое меню.",
+  "versionCode": 158,
+  "versionName": "1.0.58",
+  "url": "https://github.com/WarHamster66/DisperDrive/releases/download/v1.0.58/DisperDrive.apk",
+  "sha256": "4c47ffafda70d02f821d6e1f96af6895f5b3de5a5ad9c3b517a9a13a3b896aac",
+  "notes": "Исправили переходы из поиска, дату в журнале поездок и подписи в меню. На рисунке дороги фары по умолчанию горят. В «GPS и Wi-Fi» можно проверить Bluetooth-приёмник, посмотреть спутники и сравнить координаты с Android. Личная база Wi-Fi работает по поездкам одной машины.",
   "noticeAreas": [
-    "dashboard",
-    "climate",
     "app",
     "stability"
   ]
